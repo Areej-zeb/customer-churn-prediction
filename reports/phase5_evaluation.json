@@ -1,0 +1,50 @@
+{
+  "test_set_rows": 846,
+  "test_churners": 143,
+  "test_churn_rate": 0.169,
+  "models": {
+    "xgboost": {
+      "training_job": "churn-xgb-hpo-1-areej-016-a560916e",
+      "validation_logloss_weighted": 0.12902,
+      "test_logloss_weighted": 0.1191,
+      "ROC AUC": 0.9934,
+      "PR AUC": 0.9777,
+      "F1": 0.9301,
+      "Precision": 0.9301,
+      "Recall": 0.9301,
+      "Accuracy": 0.9764,
+      "Log loss": 0.0746,
+      "Brier": 0.0181,
+      "TP": 133.0,
+      "FP": 10.0,
+      "FN": 10.0,
+      "TN": 693.0
+    },
+    "linear_learner": {
+      "training_job": "churn-linear-hpo-1-areej-014-442dd4cd",
+      "validation_binary_f_beta": 0.63816,
+      "ROC AUC": 0.9367,
+      "PR AUC": 0.8093,
+      "F1": 0.6667,
+      "Precision": 0.5388,
+      "Recall": 0.8741,
+      "Accuracy": 0.8522,
+      "Log loss": 0.3233,
+      "Brier": 0.1018,
+      "TP": 125.0,
+      "FP": 107.0,
+      "FN": 18.0,
+      "TN": 596.0
+    }
+  },
+  "thresholds": {
+    "default": 0.5,
+    "best_f1_xgboost": 0.61,
+    "min_cost_xgboost": 0.3,
+    "cost_assumption": {
+      "false_negative": 5.0,
+      "false_positive": 1.0
+    }
+  },
+  "winner": "XGBoost"
+}
